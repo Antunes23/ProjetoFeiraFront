@@ -1,0 +1,17 @@
+.input{
+    .terms-checkbox {
+  margin-right: 1px !important; /* 4px = 0.25rem, ajuste para 2px se precisar */
+}
+
+.terms-label {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  color: #1f2937 !important; /* gray-800 */
+  line-height: 1.5 !important;
+}
+
+.terms-link {
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+}
+}

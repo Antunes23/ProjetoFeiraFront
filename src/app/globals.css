@@ -1,0 +1,126 @@
+@import "tailwindcss";
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.page-login{
+  min-height: 100vh; /* ocupa 100% da altura da tela */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url("/backgroundPlantacao.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.page-cad{
+  min-height: 100vh; /* ocupa 100% da altura da tela */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url("/backgroundPlantacao.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.page-termos{
+  min-height: 100vh; /* ocupa 100% da altura da tela */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url("/backgroundPlantacao.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+/* LOGIN PAGE */
+.login-container {
+  text-align: center;
+  margin-top: 200px;
+  font-size: bold;
+  font-size: 1.5rem;
+}
+
+h1 {
+  color: white;
+}
+
+.login-form {
+  margin-top: 30px;
+}
+
+.login-input {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  width: 300px;
+  margin-bottom: 2%;
+  color: black;
+}
+
+.login-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-button:hover {
+  background-color: #3b82f6;
+}
+
+.register-link {
+  margin-top: 20px;
+}
+
+.link {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+input{
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: rgb(150, 145, 145);
+}
+button{
+   width: 150px;
+  padding: 10px;
+  border-radius: 8px;
+
+}
+
+.terms-label {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  color: #ffffff !important; /* gray-800 */
+  line-height: 1.5 !important;
+}
+
+.terms-link {
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+}
